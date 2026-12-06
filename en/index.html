@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for the MetroPlay mobile app and how personal data is handled.">
+  <meta name="theme-color" content="#f6f3ff">
+  <title>Privacy Policy | MetroPlay — SEU Studios</title>
+  <link rel="alternate" hreflang="en" href="https://madebyseu.github.io/metroplay-privacy-policy/en/">
+  <link rel="alternate" hreflang="tr" href="https://madebyseu.github.io/metroplay-privacy-policy/">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #211b36;
+      --muted: #625d73;
+      --purple: #6546d7;
+      --purple-dark: #4a2bb5;
+      --lavender: #f1edff;
+      --line: #e9e5f2;
+      --surface: #ffffff;
+      --warning: #fff8e8;
+      --warning-line: #f0d48a;
+      --warning-ink: #674b0b;
+      --page: #f8f7fb;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--purple-dark); }
+    a:focus-visible { outline: 3px solid #aa96ff; outline-offset: 3px; border-radius: 4px; }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 48px 24px 58px;
+      background:
+        radial-gradient(ellipse at 86% 12%, rgba(255, 213, 122, .36), transparent 25rem),
+        radial-gradient(ellipse at 4% 92%, rgba(169, 148, 255, .29), transparent 24rem),
+        linear-gradient(135deg, #f3efff 0%, #fbfaff 52%, #fff8ed 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-inner, main, footer {
+      width: min(100% - 40px, 900px);
+      margin-inline: auto;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      font-weight: 750;
+      letter-spacing: -.025em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--purple);
+      color: white;
+      font-size: 17px;
+      box-shadow: 0 7px 18px rgba(101, 70, 215, .22);
+    }
+
+    .brand small {
+      display: block;
+      margin-top: -3px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .04em;
+    }
+
+    .hero h1 {
+      max-width: 720px;
+      margin: 42px 0 12px;
+      font-size: clamp(2.2rem, 7vw, 3.5rem);
+      line-height: 1.08;
+      letter-spacing: -.055em;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .updated {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding: 7px 12px;
+      border: 1px solid #e3dcfb;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .72);
+      color: #514476;
+      font-size: .86rem;
+      font-weight: 650;
+    }
+
+    main { padding-block: 34px 64px; }
+
+    .review-note {
+      margin-bottom: 24px;
+      padding: 20px 22px;
+      border: 1px solid var(--warning-line);
+      border-radius: 16px;
+      background: var(--warning);
+      color: var(--warning-ink);
+    }
+
+    .review-note h2 {
+      margin: 0 0 7px;
+      font-size: 1.05rem;
+      letter-spacing: -.015em;
+    }
+
+    .review-note p { margin: 0; }
+    .review-note ul { margin: 10px 0 0; padding-left: 21px; }
+
+    .intro {
+      margin: 0 0 18px;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--surface);
+      color: var(--muted);
+    }
+
+    .section {
+      margin-top: 16px;
+      padding: 25px 26px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--surface);
+      box-shadow: 0 5px 20px rgba(35, 25, 68, .025);
+    }
+
+    .section h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      line-height: 1.35;
+      letter-spacing: -.025em;
+    }
+
+    .section h2 span {
+      display: grid;
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border-radius: 11px;
+      background: var(--lavender);
+      color: var(--purple-dark);
+      font-size: .92rem;
+    }
+
+    .section p { margin: 0 0 12px; }
+    .section p:last-child { margin-bottom: 0; }
+    .section ul { margin: 9px 0 0; padding-left: 23px; }
+    .section li + li { margin-top: 5px; }
+
+    .contact {
+      display: inline-flex;
+      align-items: center;
+      min-height: 46px;
+      margin-top: 7px;
+      padding: 10px 17px;
+      border-radius: 12px;
+      background: var(--purple);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .18s ease, transform .18s ease;
+    }
+
+    .contact:hover { background: var(--purple-dark); transform: translateY(-1px); }
+
+    footer {
+      padding: 24px 0 34px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    footer p { margin: 0; }
+    footer a { font-weight: 650; }
+
+    @media (max-width: 560px) {
+      .hero { padding: 30px 20px 40px; }
+      .hero-inner, main, footer { width: min(100% - 28px, 900px); }
+      .hero h1 { margin-top: 34px; }
+      main { padding-top: 20px; }
+      .review-note, .intro, .section { padding: 18px; border-radius: 14px; }
+      .section h2 { font-size: 1.08rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <a class="brand" href="#top" aria-label="MetroPlay, SEU Studios">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MetroPlay<small>SEU STUDIOS</small></span>
+      </a>
+      <h1 id="top">Privacy Policy</h1>
+      <p>How MetroPlay handles your information, where it is stored and how you can manage your choices.</p>
+      <div class="updated">
+        <span aria-hidden="true">●</span>
+        Last updated: 6 December 2026 · <a href="../" hreflang="tr" lang="tr">Türkçe</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro">
+      This policy applies to the MetroPlay Android app provided by SEU Studios. MetroPlay offers mini games, player progress and optional rewarded ads. MetroPlay has no user accounts, and your profile and game records stay on your device; they are not sent to a MetroPlay server. Ads are provided by Google AdMob, as described in section 03.
+    </p>
+
+    <section class="section" aria-labelledby="info-title">
+      <h2 id="info-title"><span aria-hidden="true">01</span> Information stored on your device</h2>
+      <p>MetroPlay keeps the following information in the app’s own local data on your device:</p>
+      <ul>
+        <li>Your nickname and avatar</li>
+        <li>XP, level and game stats; game boards, scores and records</li>
+        <li>Daily mission progress and achievement status</li>
+        <li>App preferences, such as sound, and the records that stop rewards and events from being counted twice</li>
+      </ul>
+      <p>MetroPlay does not ask for an account, email address, phone number or postal address. The nickname is free text, so we recommend that you do not enter personal information in it.</p>
+    </section>
+
+    <section class="section" aria-labelledby="storage-title">
+      <h2 id="storage-title"><span aria-hidden="true">02</span> Android backup, keeping and deleting data</h2>
+      <p>MetroPlay supports Android’s automatic backup. Depending on your device’s Google backup and device transfer settings, app data may be included in your Android system backup. This does not send data to a MetroPlay server. Keeping and deleting backup copies is managed in your Android and Google account settings.</p>
+      <p>Local records stay on the device for as long as you keep using the app. You can clear the app data under Android Settings &gt; Apps &gt; MetroPlay &gt; Storage, or uninstall the app. System backups made earlier must be managed separately in the device backup settings. There is currently no separate delete-data button or account in the app.</p>
+    </section>
+
+    <section class="section" aria-labelledby="ads-title">
+      <h2 id="ads-title"><span aria-hidden="true">03</span> Ads and consent</h2>
+      <p>MetroPlay shows optional rewarded ads through Google AdMob (Google Mobile Ads SDK). Watching ads is optional; every game can be played without them.</p>
+      <p>MetroPlay uses Google’s User Messaging Platform (UMP) to ask for your consent where required, for example in the European Economic Area, the United Kingdom and Switzerland. The Google Mobile Ads SDK starts only after the UMP consent check, and ads are requested only when your consent status allows it. You can review or change your choices at any time from <strong>Profile &gt; Privacy and data use &gt; Manage privacy preferences</strong> in the app, when this option applies to you.</p>
+      <p>According to Google, the Google Mobile Ads SDK may automatically collect and share data such as your IP address, in-app interactions, diagnostics and device or account identifiers (including the advertising ID) for advertising, analytics and fraud prevention. Google and its ad partners process this data under their own policies. For more information, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from apps that use its services</a>.</p>
+    </section>
+
+    <section class="section" aria-labelledby="permissions-title">
+      <h2 id="permissions-title"><span aria-hidden="true">04</span> Internet and app permissions</h2>
+      <p>Games can be played offline. MetroPlay uses the internet only for the consent check and the ad service. The app uses vibration for game feedback, and the Google Mobile Ads SDK adds network and advertising ID permissions. MetroPlay does not ask for permissions such as location, camera, microphone or contacts.</p>
+    </section>
+
+    <section class="section" aria-labelledby="security-title">
+      <h2 id="security-title"><span aria-hidden="true">05</span> Security</h2>
+      <p>App records are kept in Android’s private app storage and are protected by the Android app sandbox. Security for system backups depends on your device and Google account settings.</p>
+    </section>
+
+    <section class="section" aria-labelledby="children-title">
+      <h2 id="children-title"><span aria-hidden="true">06</span> Children’s privacy</h2>
+      <p>MetroPlay is intended for a general teen and adult audience and is not designed specifically for children.</p>
+    </section>
+
+    <section class="section" aria-labelledby="changes-title">
+      <h2 id="changes-title"><span aria-hidden="true">07</span> Changes to this policy</h2>
+      <p>This policy may be updated when app features, ad services or applicable requirements change. The current version is published on this page, and the date of the latest update is shown at the top of the page.</p>
+    </section>
+
+    <section class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span aria-hidden="true">08</span> Contact</h2>
+      <p>If you have questions about this policy or MetroPlay’s privacy practices, you can contact SEU Studios by email.</p>
+      <a class="contact" href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 SEU Studios · MetroPlay</p>
+  </footer>
+</body>
+</html>
