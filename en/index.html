@@ -71,7 +71,7 @@
         <li class="c-mint"><a href="#on-device">Information Stored on Your Device</a></li>
         <li class="c-violet"><a href="#ads">Rewarded Ads and Google AdMob</a></li>
         <li class="c-rose"><a href="#consent">Consent and Privacy Choices</a></li>
-        <li class="c-lime"><a href="#unity">Game Engine (Unity) Technical Data</a></li>
+        <li class="c-lime"><a href="#unity">Game Engine (Unity)</a></li>
         <li class="c-teal"><a href="#permissions">App Permissions</a></li>
         <li class="c-coral"><a href="#backup">Android Backup</a></li>
         <li class="c-sapphire"><a href="#deletion">Keeping and Deleting Data</a></li>
@@ -97,8 +97,8 @@
         <ul>
           <li>There is no user account and no sign-in.</li>
           <li>SEU Studios runs no server that stores player profiles or game records.</li>
-          <li>The games can be played without an internet connection. The internet is used for Google's consent and ad services and for the technical services of the Unity game engine.</li>
-          <li>The games run on the Unity game engine. Unity's ad service is not used in the app; the technical data the engine sends is described separately below.</li>
+          <li>The games can be played without an internet connection. The internet is used only for Google's consent and ad services.</li>
+          <li>The games run on the Unity game engine. Unity's cloud, diagnostics, analytics and ad services are turned off in the app (details below).</li>
         </ul>
       </section>
 
@@ -153,14 +153,9 @@
       </section>
 
       <section id="unity" class="c-lime" aria-labelledby="unity-title">
-        <h2 id="unity-title"><span class="stop" aria-hidden="true">6</span>Game Engine (Unity) Technical Data</h2>
-        <p>The games in MetroPlay run on the <strong>Unity</strong> game engine. When you open a game, the Unity engine connects to Unity Technologies' servers to fetch configuration and may send technical data as part of the engine's diagnostics service. According to Unity, this data is:</p>
-        <ul>
-          <li>Crash and error logs</li>
-          <li>App diagnostics and performance information, such as device model, operating system version and app version</li>
-          <li>An identifier generated for each installation (not used to identify you or your device hardware directly)</li>
-        </ul>
-        <p>According to Unity, this data is encrypted in transit, is not shared with third parties and is used to find technical problems in the game. MetroPlay does not send your nickname, scores or game records to Unity, and Unity's ad service is not used. For details, see <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">Unity's game player and app user privacy policy</a>.</p>
+        <h2 id="unity-title"><span class="stop" aria-hidden="true">6</span>Game Engine (Unity)</h2>
+        <p>The games in MetroPlay run on the <strong>Unity</strong> game engine. The engine runs only on your device: Unity's cloud services, diagnostics (crash and performance reporting), analytics and ad services are turned off in the app. The game engine therefore does not connect to Unity Technologies' servers or send them any data.</p>
+        <p>Unity keeps your game records only in the app's storage on your device (see "Information Stored on Your Device").</p>
       </section>
 
       <section id="permissions" class="c-teal" aria-labelledby="permissions-title">
@@ -168,7 +163,7 @@
         <p>MetroPlay does not show any permission request while you use it. The permission list of the release version contains:</p>
         <ul>
           <li><strong>Vibration:</strong> for move, combo and completion feedback. You can turn it off in the profile settings.</li>
-          <li><strong>Internet and network state:</strong> for the consent check, rewarded ads and the game engine's technical services. Added by the Google Mobile Ads SDK.</li>
+          <li><strong>Internet and network state:</strong> for the consent check and rewarded ads. Added by the Google Mobile Ads SDK.</li>
           <li><strong>Advertising ID and Android ad APIs</strong> (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>): for ad delivery and measurement. Added by the Google Mobile Ads SDK.</li>
           <li><strong>Wake lock and foreground service</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): added for short background tasks of Google libraries.</li>
         </ul>
@@ -189,7 +184,7 @@
           <li>You can delete all local MetroPlay data under <strong>Settings &gt; Apps &gt; MetroPlay &gt; Storage &gt; Clear data</strong>.</li>
           <li>Uninstalling the app also removes all MetroPlay data from the device.</li>
           <li>Android system backups made earlier are managed separately in your device and Google account backup settings.</li>
-          <li>Technical data sent to Unity is subject to Unity's retention rules. How long data collected by the Google Mobile Ads SDK is kept is subject to Google's policies. Resetting or deleting your advertising ID breaks that ID's link to you.</li>
+          <li>How long data collected by the Google Mobile Ads SDK is kept is subject to Google's policies. Resetting or deleting your advertising ID breaks that ID's link to you.</li>
         </ul>
         <p class="note">There is currently no separate "delete my data" button in the app; the Android setting above deletes all local data at once.</p>
       </section>
@@ -199,7 +194,7 @@
         <ul>
           <li>Android's app sandbox keeps game records separate from other apps.</li>
           <li>Because the records contain only game progress and preferences, they are not encrypted separately inside the app; the storage encryption your device provides also applies to them.</li>
-          <li>Consent, ad and game engine communication with Google and Unity services uses encrypted connections.</li>
+          <li>Consent and ad communication with Google services uses encrypted connections.</li>
         </ul>
         <p>We recommend that you use a screen lock and install system updates. No software or storage method can guarantee absolute security.</p>
       </section>
@@ -207,7 +202,7 @@
       <section id="rights" class="c-violet" aria-labelledby="rights-title">
         <h2 id="rights-title"><span class="stop" aria-hidden="true">11</span>Your Rights</h2>
         <p>Because your game data is only on your device, you control viewing, changing and deleting it: you can change your nickname and avatar in the profile and delete all data as described above.</p>
-        <p>For questions about your rights under the GDPR, the UK GDPR, Turkey's personal data protection law (KVKK) or similar laws, and for requests about the technical data sent to Unity, write to us. Requests about data that Google processes for advertising can also be managed through the privacy choices in the app and Google's own tools (for example <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a>).</p>
+        <p>For questions about your rights under the GDPR, the UK GDPR, Turkey's personal data protection law (KVKK) or similar laws, write to us. Requests about data that Google processes for advertising can also be managed through the privacy choices in the app and Google's own tools (for example <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a>).</p>
       </section>
 
       <section id="children" class="c-rose" aria-labelledby="children-title">

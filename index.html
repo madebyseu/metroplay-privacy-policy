@@ -71,7 +71,7 @@
         <li class="c-mint"><a href="#cihazda">Cihazda Saklanan Bilgiler</a></li>
         <li class="c-violet"><a href="#reklamlar">Ödüllü Reklamlar ve Google AdMob</a></li>
         <li class="c-rose"><a href="#riza">Rıza ve Gizlilik Tercihleri</a></li>
-        <li class="c-lime"><a href="#unity">Oyun Motoru (Unity) Teknik Verileri</a></li>
+        <li class="c-lime"><a href="#unity">Oyun Motoru (Unity)</a></li>
         <li class="c-teal"><a href="#izinler">Uygulama İzinleri</a></li>
         <li class="c-coral"><a href="#yedekleme">Android Yedeklemesi</a></li>
         <li class="c-sapphire"><a href="#silme">Saklama Süresi ve Veri Silme</a></li>
@@ -97,8 +97,8 @@
         <ul>
           <li>Uygulamada kullanıcı hesabı oluşturma veya oturum açma yoktur.</li>
           <li>SEU Studios'un işlettiği, oyuncu profillerini veya oyun kayıtlarını saklayan bir sunucu yoktur.</li>
-          <li>Oyunlar internet bağlantısı olmadan oynanabilir. İnternet; Google'ın rıza ve reklam hizmetleri ile Unity oyun motorunun teknik hizmetleri için kullanılır.</li>
-          <li>Oyunlar Unity oyun motoruyla çalışır. Unity'nin reklam hizmeti uygulamada kullanılmaz; motorun gönderdiği teknik veriler aşağıda ayrıca açıklanır.</li>
+          <li>Oyunlar internet bağlantısı olmadan oynanabilir. İnternet yalnızca Google'ın rıza ve reklam hizmetleri için kullanılır.</li>
+          <li>Oyunlar Unity oyun motoruyla çalışır. Unity'nin bulut, tanılama, analitik ve reklam hizmetleri uygulamada kapalıdır (ayrıntılar aşağıda).</li>
         </ul>
       </section>
 
@@ -153,14 +153,9 @@
       </section>
 
       <section id="unity" class="c-lime" aria-labelledby="unity-baslik">
-        <h2 id="unity-baslik"><span class="stop" aria-hidden="true">6</span>Oyun Motoru (Unity) Teknik Verileri</h2>
-        <p>MetroPlay'deki oyunlar <strong>Unity</strong> oyun motoruyla çalışır. Bir oyunu açtığınızda Unity motoru, Unity Technologies'in sunucularına bağlanarak yapılandırma bilgisi alır ve motorun tanılama hizmeti kapsamında teknik veri gönderebilir. Unity'nin açıklamasına göre bu veriler şunlardır:</p>
-        <ul>
-          <li>Çökme ve hata kayıtları</li>
-          <li>Uygulama tanılama ve performans bilgileri, örneğin cihaz modeli, işletim sistemi sürümü ve uygulama sürümü</li>
-          <li>Kurulum başına üretilen bir tanımlayıcı (sizi veya cihazınızın donanımını doğrudan tanımlamak için kullanılmaz)</li>
-        </ul>
-        <p>Unity'ye göre bu veriler aktarım sırasında şifrelenir, üçüncü taraflarla paylaşılmaz ve oyunun teknik sorunlarını bulmak için kullanılır. MetroPlay, Unity'ye takma adınızı, skorlarınızı veya oyun kayıtlarınızı göndermez; Unity'nin reklam hizmeti de kullanılmaz. Ayrıntılar için <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">Unity'nin oyuncu ve uygulama kullanıcısı gizlilik politikasına</a> bakabilirsiniz.</p>
+        <h2 id="unity-baslik"><span class="stop" aria-hidden="true">6</span>Oyun Motoru (Unity)</h2>
+        <p>MetroPlay'deki oyunlar <strong>Unity</strong> oyun motoruyla çalışır. Motor yalnızca cihazınızda çalışır: Unity'nin bulut hizmetleri, tanılama (çökme ve performans raporlama), analitik ve reklam hizmetleri uygulamada kapalıdır. Bu nedenle oyun motoru Unity Technologies'in sunucularına bağlanmaz ve onlara veri göndermez.</p>
+        <p>Oyun kayıtlarınız Unity tarafından yalnızca cihazdaki uygulama alanında saklanır (bkz. "Cihazda Saklanan Bilgiler").</p>
       </section>
 
       <section id="izinler" class="c-teal" aria-labelledby="izinler-baslik">
@@ -168,7 +163,7 @@
         <p>MetroPlay çalışma sırasında sizden izin isteyen bir pencere göstermez. Yayın sürümünün izin listesinde şunlar bulunur:</p>
         <ul>
           <li><strong>Titreşim:</strong> Hamle, kombo ve tamamlama geri bildirimi için. Profil ayarlarından kapatılabilir.</li>
-          <li><strong>İnternet ve ağ durumu:</strong> Rıza kontrolü, ödüllü reklamlar ve oyun motorunun teknik hizmetleri için. Google Mobile Ads SDK tarafından eklenir.</li>
+          <li><strong>İnternet ve ağ durumu:</strong> Rıza kontrolü ve ödüllü reklamlar için. Google Mobile Ads SDK tarafından eklenir.</li>
           <li><strong>Reklam kimliği ve Android reklam API'leri</strong> (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>): Reklam sunumu ve ölçümü için. Google Mobile Ads SDK tarafından eklenir.</li>
           <li><strong>Uyanık tutma ve ön plan hizmeti</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): Google kitaplıklarının kısa arka plan işleri için eklenir.</li>
         </ul>
@@ -189,7 +184,7 @@
           <li><strong>Ayarlar &gt; Uygulamalar &gt; MetroPlay &gt; Depolama &gt; Verileri temizle</strong> yolundan tüm yerel MetroPlay verilerini silebilirsiniz.</li>
           <li>Uygulamayı kaldırmak da cihazdaki tüm MetroPlay verilerini kaldırır.</li>
           <li>Daha önce oluşturulmuş Android sistem yedekleri cihazınızın ve Google hesabınızın yedekleme ayarlarından ayrıca yönetilir.</li>
-          <li>Unity'ye gönderilen teknik veriler Unity'nin saklama kurallarına tabidir. Google Mobile Ads SDK'nın topladığı verilerin saklanma süresi Google'ın politikalarına tabidir. Reklam kimliğinizi sıfırlamak veya silmek bu kimliğin sizinle ilişkisini keser.</li>
+          <li>Google Mobile Ads SDK'nın topladığı verilerin saklanma süresi Google'ın politikalarına tabidir. Reklam kimliğinizi sıfırlamak veya silmek bu kimliğin sizinle ilişkisini keser.</li>
         </ul>
         <p class="note">Şu anda uygulama içinde ayrı bir "verilerimi sil" düğmesi yoktur; yukarıdaki Android ayarı tüm yerel verileri tek seferde siler.</p>
       </section>
@@ -199,7 +194,7 @@
         <ul>
           <li>Oyun kayıtları Android'in uygulama alanı yalıtımıyla diğer uygulamalardan ayrılır.</li>
           <li>Kayıtlar yalnızca oyun ilerlemesi ve tercihlerden oluştuğu için uygulama içinde ayrıca şifrelenmez; cihazınızın sağladığı depolama şifrelemesi bu kayıtlar için de geçerlidir.</li>
-          <li>Rıza, reklam ve oyun motoru iletişimi Google ve Unity hizmetleriyle şifreli bağlantı üzerinden yapılır.</li>
+          <li>Rıza ve reklam iletişimi Google hizmetleriyle şifreli bağlantı üzerinden yapılır.</li>
         </ul>
         <p>Cihazınızda ekran kilidi kullanmanızı ve sistem güncellemelerini yüklemenizi öneririz. Hiçbir yazılım veya saklama yöntemi mutlak güvenlik garantisi veremez.</p>
       </section>
@@ -207,7 +202,7 @@
       <section id="haklar" class="c-violet" aria-labelledby="haklar-baslik">
         <h2 id="haklar-baslik"><span class="stop" aria-hidden="true">11</span>Haklarınız</h2>
         <p>Oyun verileriniz yalnızca cihazınızda bulunduğundan onları görme, değiştirme ve silme kontrolü sizdedir: takma adı ve avatarı profilden değiştirebilir, tüm verileri yukarıda anlatıldığı şekilde silebilirsiniz.</p>
-        <p>6698 sayılı KVKK, GDPR ve benzeri düzenlemeler kapsamındaki haklarınızla ilgili sorular ve Unity'ye gönderilen teknik verilerle ilgili talepleriniz için bize yazabilirsiniz. Google'ın reklam amacıyla işlediği verilerle ilgili talepleri, uygulamadaki gizlilik tercihleri ve Google'ın kendi araçları (örneğin <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google Reklam Merkezim</a>) üzerinden de yönetebilirsiniz.</p>
+        <p>6698 sayılı KVKK, GDPR ve benzeri düzenlemeler kapsamındaki haklarınızla ilgili sorular için bize yazabilirsiniz. Google'ın reklam amacıyla işlediği verilerle ilgili talepleri, uygulamadaki gizlilik tercihleri ve Google'ın kendi araçları (örneğin <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google Reklam Merkezim</a>) üzerinden de yönetebilirsiniz.</p>
       </section>
 
       <section id="cocuklar" class="c-rose" aria-labelledby="cocuklar-baslik">
