@@ -46,9 +46,9 @@
     <div class="hero">
       <p class="eyebrow">Android game</p>
       <h1>Privacy Policy</h1>
-      <p class="lead">This policy explains what MetroPlay, the game developed by SEU Studios, keeps on your device, what data may be processed with Google for rewarded ads, and how you can manage your choices.</p>
+      <p class="lead">This policy explains what MetroPlay, the game developed by SEU Studios, keeps on your device, what data may be processed with Google for rewarded ads and anonymous usage statistics, and how you can manage your choices.</p>
       <ul class="meta">
-        <li><strong>Last updated:</strong> <time datetime="2026-12-06">6 December 2026</time></li>
+        <li><strong>Last updated:</strong> <time datetime="2026-12-08">8 December 2026</time></li>
         <li><strong>App package:</strong> com.metroplay.app</li>
       </ul>
       <div class="route" aria-hidden="true">
@@ -60,6 +60,7 @@
       <li class="c-mint"><strong>No account</strong>No sign-up, sign-in, email address or phone number.</li>
       <li class="c-sapphire"><strong>Game data stays on your device</strong>Your profile and game records are not sent to any MetroPlay server.</li>
       <li class="c-ticket"><strong>Ads are optional</strong>Rewarded ads are shown through Google AdMob; every game can be played without them.</li>
+      <li class="c-violet"><strong>Anonymous usage statistics</strong>Which screens and games are opened is counted with Google Analytics for Firebase; you can turn it off in the app.</li>
       <li class="c-rose"><strong>No sensitive permissions</strong>No location, camera, microphone or contacts permission.</li>
     </ul>
 
@@ -70,17 +71,18 @@
         <li class="c-sapphire"><a href="#how-it-works">How MetroPlay Works</a></li>
         <li class="c-mint"><a href="#on-device">Information Stored on Your Device</a></li>
         <li class="c-violet"><a href="#ads">Rewarded Ads and Google AdMob</a></li>
-        <li class="c-rose"><a href="#consent">Consent and Privacy Choices</a></li>
-        <li class="c-lime"><a href="#unity">Game Engine (Unity)</a></li>
-        <li class="c-teal"><a href="#permissions">App Permissions</a></li>
-        <li class="c-coral"><a href="#backup">Android Backup</a></li>
-        <li class="c-sapphire"><a href="#deletion">Keeping and Deleting Data</a></li>
-        <li class="c-mint"><a href="#security">Data Security</a></li>
-        <li class="c-violet"><a href="#rights">Your Rights</a></li>
-        <li class="c-rose"><a href="#children">Children's Privacy</a></li>
-        <li class="c-lime"><a href="#hosting">Hosting of This Page</a></li>
-        <li class="c-teal"><a href="#changes">Changes to This Policy</a></li>
-        <li class="c-coral"><a href="#contact">Contact</a></li>
+        <li class="c-rose"><a href="#statistics">Usage Statistics (Google Analytics for Firebase)</a></li>
+        <li class="c-lime"><a href="#consent">Consent and Privacy Choices</a></li>
+        <li class="c-teal"><a href="#unity">Game Engine (Unity)</a></li>
+        <li class="c-coral"><a href="#permissions">App Permissions</a></li>
+        <li class="c-sapphire"><a href="#backup">Android Backup</a></li>
+        <li class="c-mint"><a href="#deletion">Keeping and Deleting Data</a></li>
+        <li class="c-violet"><a href="#security">Data Security</a></li>
+        <li class="c-rose"><a href="#rights">Your Rights</a></li>
+        <li class="c-lime"><a href="#children">Children's Privacy</a></li>
+        <li class="c-teal"><a href="#hosting">Hosting of This Page</a></li>
+        <li class="c-coral"><a href="#changes">Changes to This Policy</a></li>
+        <li class="c-sapphire"><a href="#contact">Contact</a></li>
       </ol>
     </nav>
 
@@ -97,7 +99,7 @@
         <ul>
           <li>There is no user account and no sign-in.</li>
           <li>SEU Studios runs no server that stores player profiles or game records.</li>
-          <li>The games can be played without an internet connection. The internet is used only for Google's consent and ad services.</li>
+          <li>The games can be played without an internet connection. The internet is used only for Google's consent, ad and usage statistics services.</li>
           <li>The games run on the Unity game engine. Unity's cloud, diagnostics, analytics and ad services are turned off in the app (details below).</li>
         </ul>
       </section>
@@ -142,9 +144,30 @@
         <p class="note">MetroPlay does not send your game profile, nickname, scores or game records to the ad network.</p>
       </section>
 
-      <section id="consent" class="c-rose" aria-labelledby="consent-title">
-        <h2 id="consent-title"><span class="stop" aria-hidden="true">5</span>Consent and Privacy Choices</h2>
-        <p>MetroPlay manages your consent choices with Google's <strong>User Messaging Platform (UMP)</strong> SDK. Users in the European Economic Area, the United Kingdom and Switzerland see a consent message in English or Turkish before any ads; in it you can allow or refuse the use of personal data for advertising.</p>
+      <section id="statistics" class="c-rose" aria-labelledby="statistics-title">
+        <h2 id="statistics-title"><span class="stop" aria-hidden="true">5</span>Usage Statistics (Google Analytics for Firebase)</h2>
+        <p>To improve MetroPlay, for example to understand which games people enjoy and where players leave the app, anonymous usage statistics are collected with Google's <strong>Google Analytics for Firebase</strong>. This information is used for aggregate counts, not to identify a person.</p>
+        <p>What is sent:</p>
+        <ul>
+          <li>Which screens and games are opened (for example "Home" or "Sudoku Mini")</li>
+          <li>Session information, such as the app's first open and the number and length of sessions</li>
+          <li>Device model, Android version, app version, language and country</li>
+          <li>An app instance ID, a random ID given to this installation of the app</li>
+          <li>Coarse location (country or city level) derived from the IP address; according to Google, the IP address is masked and not stored</li>
+        </ul>
+        <p>What is not sent: your nickname, avatar, scores and game records. These statistics <strong>do not use the Android advertising ID or the Android ID</strong>; the data is not used for ads or ad personalisation, and Google Signals is off.</p>
+        <ul>
+          <li>Detailed event data is kept in Google Analytics for 2 months and then deleted; aggregate reports consist of anonymous counts.</li>
+          <li>In the European Economic Area, the United Kingdom and Switzerland, statistics are only sent if you allowed it in the consent message.</li>
+          <li>You can turn statistics off at any time in the app under <strong>Profile &gt; Privacy and data use &gt; Usage statistics</strong>. When you turn them off, sending stops and the app instance ID is deleted from the device.</li>
+          <li>Without a connection, statistics wait briefly on the device and are sent when you are back online.</li>
+        </ul>
+        <p>Google processes this data as a service provider. For details see the <a href="https://support.google.com/analytics/answer/11582702?hl=en" rel="noopener noreferrer">Google Analytics data disclosure</a> and the <a href="https://policies.google.com/privacy?hl=en" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+      </section>
+
+      <section id="consent" class="c-lime" aria-labelledby="consent-title">
+        <h2 id="consent-title"><span class="stop" aria-hidden="true">6</span>Consent and Privacy Choices</h2>
+        <p>MetroPlay manages your consent choices with Google's <strong>User Messaging Platform (UMP)</strong> SDK. Users in the European Economic Area, the United Kingdom and Switzerland see a consent message in English or Turkish before any ads; in it you can allow or refuse the use of personal data for advertising and for usage statistics.</p>
         <ul>
           <li>When the app opens, it checks your consent status first. The Google Mobile Ads SDK starts only after this check, and ads are requested only when your consent status allows it.</li>
           <li>If you refuse consent, the games and all features still work; depending on your choice, Google may show more limited ads or no ads.</li>
@@ -152,76 +175,78 @@
         </ul>
       </section>
 
-      <section id="unity" class="c-lime" aria-labelledby="unity-title">
-        <h2 id="unity-title"><span class="stop" aria-hidden="true">6</span>Game Engine (Unity)</h2>
+      <section id="unity" class="c-teal" aria-labelledby="unity-title">
+        <h2 id="unity-title"><span class="stop" aria-hidden="true">7</span>Game Engine (Unity)</h2>
         <p>The games in MetroPlay run on the <strong>Unity</strong> game engine. The engine runs only on your device: Unity's cloud services, diagnostics (crash and performance reporting), analytics and ad services are turned off in the app. The game engine therefore does not connect to Unity Technologies' servers or send them any data.</p>
         <p>Unity keeps your game records only in the app's storage on your device (see "Information Stored on Your Device").</p>
       </section>
 
-      <section id="permissions" class="c-teal" aria-labelledby="permissions-title">
-        <h2 id="permissions-title"><span class="stop" aria-hidden="true">7</span>App Permissions</h2>
-        <p>MetroPlay does not show any permission request while you use it. The permission list of the release version contains:</p>
+      <section id="permissions" class="c-coral" aria-labelledby="permissions-title">
+        <h2 id="permissions-title"><span class="stop" aria-hidden="true">8</span>App Permissions</h2>
+        <p>MetroPlay asks for a permission only when you turn on the daily reminder (notifications). The permission list of the release version contains:</p>
         <ul>
           <li><strong>Vibration:</strong> for move, combo and completion feedback. You can turn it off in the profile settings.</li>
-          <li><strong>Internet and network state:</strong> for the consent check and rewarded ads. Added by the Google Mobile Ads SDK.</li>
+          <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): for the daily reminder. The reminder is off by default; if you turn it on, Android 13 and later ask for this permission. The notification is created on the device and no data is sent for it. You can turn it off in the profile settings.</li>
+          <li><strong>Internet and network state:</strong> for the consent check, rewarded ads and usage statistics. Added by the Google Mobile Ads SDK and Firebase.</li>
           <li><strong>Advertising ID and Android ad APIs</strong> (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>): for ad delivery and measurement. Added by the Google Mobile Ads SDK.</li>
           <li><strong>Wake lock and foreground service</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): added for short background tasks of Google libraries.</li>
         </ul>
-        <p>MetroPlay does not ask for location, camera, microphone, contacts, photo/file access or notification permissions.</p>
+        <p>MetroPlay does not ask for location, camera, microphone, contacts or photo/file access permissions.</p>
         <p>You can reset or delete your Android advertising ID under <strong>Settings &gt; Google &gt; Ads</strong> (on some devices <strong>Settings &gt; Privacy &gt; Ads</strong>).</p>
       </section>
 
-      <section id="backup" class="c-coral" aria-labelledby="backup-title">
-        <h2 id="backup-title"><span class="stop" aria-hidden="true">8</span>Android Backup</h2>
+      <section id="backup" class="c-sapphire" aria-labelledby="backup-title">
+        <h2 id="backup-title"><span class="stop" aria-hidden="true">9</span>Android Backup</h2>
         <p>MetroPlay supports Android's automatic backup. If Google backup or device-to-device transfer is turned on, your profile, game progress and preferences may be included in your Android system backup, so your progress can be restored on a new device.</p>
         <p>This backup is managed by Google through your Google account and device settings; no data is sent to a MetroPlay server and SEU Studios cannot access these backups. You can turn off or manage backup in your device's Android backup settings.</p>
       </section>
 
-      <section id="deletion" class="c-sapphire" aria-labelledby="deletion-title">
-        <h2 id="deletion-title"><span class="stop" aria-hidden="true">9</span>Keeping and Deleting Data</h2>
+      <section id="deletion" class="c-mint" aria-labelledby="deletion-title">
+        <h2 id="deletion-title"><span class="stop" aria-hidden="true">10</span>Keeping and Deleting Data</h2>
         <p>Information on your device stays there until you delete it or uninstall the app. There is no account or developer server record that needs to be deleted outside the app.</p>
         <ul>
           <li>You can delete all local MetroPlay data under <strong>Settings &gt; Apps &gt; MetroPlay &gt; Storage &gt; Clear data</strong>.</li>
           <li>Uninstalling the app also removes all MetroPlay data from the device.</li>
           <li>Android system backups made earlier are managed separately in your device and Google account backup settings.</li>
+          <li>Detailed usage statistics event data is deleted from Google Analytics after 2 months. Turning statistics off in the app or clearing the app's data deletes the app instance ID from the device.</li>
           <li>How long data collected by the Google Mobile Ads SDK is kept is subject to Google's policies. Resetting or deleting your advertising ID breaks that ID's link to you.</li>
         </ul>
-        <p class="note">There is currently no separate "delete my data" button in the app; the Android setting above deletes all local data at once.</p>
+        <p class="note">The <strong>Profile &gt; Settings &gt; Reset progress</strong> button in the app deletes your level, XP, badges, records and unfinished games; settings such as language, sound and your ad choice stay. To delete all local data at once, use the Android setting above.</p>
       </section>
 
-      <section id="security" class="c-mint" aria-labelledby="security-title">
-        <h2 id="security-title"><span class="stop" aria-hidden="true">10</span>Data Security</h2>
+      <section id="security" class="c-violet" aria-labelledby="security-title">
+        <h2 id="security-title"><span class="stop" aria-hidden="true">11</span>Data Security</h2>
         <ul>
           <li>Android's app sandbox keeps game records separate from other apps.</li>
           <li>Because the records contain only game progress and preferences, they are not encrypted separately inside the app; the storage encryption your device provides also applies to them.</li>
-          <li>Consent and ad communication with Google services uses encrypted connections.</li>
+          <li>Consent, ad and usage statistics communication with Google services uses encrypted (TLS) connections.</li>
         </ul>
         <p>We recommend that you use a screen lock and install system updates. No software or storage method can guarantee absolute security.</p>
       </section>
 
-      <section id="rights" class="c-violet" aria-labelledby="rights-title">
-        <h2 id="rights-title"><span class="stop" aria-hidden="true">11</span>Your Rights</h2>
+      <section id="rights" class="c-rose" aria-labelledby="rights-title">
+        <h2 id="rights-title"><span class="stop" aria-hidden="true">12</span>Your Rights</h2>
         <p>Because your game data is only on your device, you control viewing, changing and deleting it: you can change your nickname and avatar in the profile and delete all data as described above.</p>
         <p>For questions about your rights under the GDPR, the UK GDPR, Turkey's personal data protection law (KVKK) or similar laws, write to us. Requests about data that Google processes for advertising can also be managed through the privacy choices in the app and Google's own tools (for example <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a>).</p>
       </section>
 
-      <section id="children" class="c-rose" aria-labelledby="children-title">
-        <h2 id="children-title"><span class="stop" aria-hidden="true">12</span>Children's Privacy</h2>
+      <section id="children" class="c-lime" aria-labelledby="children-title">
+        <h2 id="children-title"><span class="stop" aria-hidden="true">13</span>Children's Privacy</h2>
         <p>MetroPlay is intended for a general teen and adult audience. It is not designed specifically for children and does not knowingly collect personal data from children. If you believe a child has sent us personal information, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
       </section>
 
-      <section id="hosting" class="c-lime" aria-labelledby="hosting-title">
-        <h2 id="hosting-title"><span class="stop" aria-hidden="true">13</span>Hosting of This Page</h2>
+      <section id="hosting" class="c-teal" aria-labelledby="hosting-title">
+        <h2 id="hosting-title"><span class="stop" aria-hidden="true">14</span>Hosting of This Page</h2>
         <p>This page is hosted on GitHub Pages. GitHub may process technical data about access to the page (such as IP address) under its own privacy policy. This page uses no cookies, analytics, ads or external JavaScript, and its fonts are loaded from this site.</p>
       </section>
 
-      <section id="changes" class="c-teal" aria-labelledby="changes-title">
-        <h2 id="changes-title"><span class="stop" aria-hidden="true">14</span>Changes to This Policy</h2>
+      <section id="changes" class="c-coral" aria-labelledby="changes-title">
+        <h2 id="changes-title"><span class="stop" aria-hidden="true">15</span>Changes to This Policy</h2>
         <p>We may update this policy when the app's features, ad services or data handling change. The current version is always published on this page, and the "Last updated" date at the top is changed.</p>
       </section>
 
-      <section id="contact" class="c-coral" aria-labelledby="contact-title">
-        <h2 id="contact-title"><span class="stop" aria-hidden="true">15</span>Contact</h2>
+      <section id="contact" class="c-sapphire" aria-labelledby="contact-title">
+        <h2 id="contact-title"><span class="stop" aria-hidden="true">16</span>Contact</h2>
         <p>For questions or requests about privacy, data processing or this policy, contact us:</p>
         <div class="contact-card">
           <span>SEU Studios</span>
@@ -235,7 +260,7 @@
     <div class="container">
       <p><strong>MetroPlay</strong> · SEU Studios</p>
       <p>Contact: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> · <a href="../" hreflang="tr" lang="tr">Türkçe sürüm</a></p>
-      <p>Last updated: <time datetime="2026-12-06">6 December 2026</time></p>
+      <p>Last updated: <time datetime="2026-12-08">8 December 2026</time></p>
     </div>
   </footer>
 </body>
