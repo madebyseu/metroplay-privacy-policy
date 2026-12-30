@@ -101,7 +101,7 @@
 
       <section id="how-it-works" class="c-sapphire" aria-labelledby="how-it-works-title">
         <h2 id="how-it-works-title"><span class="stop" aria-hidden="true">2</span>How MetroPlay Works</h2>
-        <p>MetroPlay is a game collection with seven mini games (Number Merge, Block Puzzle, Memory Rush, Sudoku Mini, Word Hunt, Nonogram and Logic Flow), XP and levels, daily tasks, a login streak, a daily wheel and achievements.</p>
+        <p>MetroPlay is a game collection with seven mini games (Number Merge, Block Puzzle, Memory Rush, Sudoku Mini, Word Search, Nonogram and Logic Flow), XP and levels, daily tasks, a login streak, a daily wheel and achievements.</p>
         <ul>
           <li>There is no MetroPlay account or sign-in, and SEU Studios runs no server that stores game records.</li>
           <li>The games work without an internet connection. The app has no internet permission; leaderboards, the update check and the rating window work through Google Play services on your phone.</li>
@@ -126,7 +126,7 @@
         </ul>
         <h3>Preferences and consistency records</h3>
         <ul>
-          <li>Sound, vibration, reduced motion and app language preferences</li>
+          <li>Sound, vibration, reduced motion, app language and daily reminder (on or off, and its time) preferences</li>
           <li>Local records that stop rewards or game events from being counted twice, and stop daily rewards from being claimed again by changing the device clock</li>
         </ul>
         <p>This information is used only to run the game, keep your progress and give rewards correctly. The nickname is free text, so we recommend that you do not enter your real name or other personal information in it.</p>
@@ -140,7 +140,7 @@
           <li><strong>Statistics:</strong> screens and games opened, game results, device model, Android and app version, language, approximate location at country or city level and a random ID given to the installation.</li>
         </ul>
         <p>Your nickname, scores and game records were not sent to these services. Updating the app stops this; version 1.5.0 does not use the ad and statistics files an older version left on the phone, and clearing the app data deletes them. In an older version you can turn statistics off on the <strong>Profile &gt; Settings &gt; Privacy and data use</strong> screen.</p>
-        <p>Detailed event data in Google Analytics is deleted after 2 months. Google's policies apply to how long ad data is kept; you can reset or delete your advertising ID in your device settings.</p>
+        <p>We moved the statistics records kept in Google Analytics to its trash on 30 December 2026; Google deletes them permanently on 3 February 2027. Google's policies apply to how long ad data is kept; you can reset or delete your advertising ID in your device settings.</p>
         <ul>
           <li><a href="https://policies.google.com/privacy?hl=en" rel="noopener noreferrer">Google Privacy Policy</a></li>
           <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">Google Mobile Ads SDK data disclosure</a></li>
@@ -153,18 +153,18 @@
         <p>MetroPlay's rankings (the top scores of each game, a total XP ranking and a weekly XP ranking) use Google's <strong>Google Play Games</strong> service and are optional. SEU Studios runs no ranking server; the rankings are kept and shown by Google.</p>
         <ul>
           <li>If you use Google Play Games on your device, Play Games may recognise you automatically when MetroPlay opens, and Google may show a short welcome message. If you are not signed in, you are asked to sign in only when you tap <strong>Profile &gt; Rankings</strong>.</li>
-          <li>If you are signed in to Play Games, MetroPlay sends the scores of the games you finish (each game has its own ranking), your total XP and the XP you earned this week (the weekly ranking, which resets every Sunday at 10:00 Turkey time). They are linked to your Play Games player ID.</li>
+          <li>If you are signed in to Play Games, MetroPlay sends the scores of the games you finish (each game has its own ranking), your total XP and the XP you earned this week (the weekly ranking, which resets every Sunday at 10:00 Turkey time). The first time scores are sent, your best game scores from before you signed in are also sent once. They are linked to your Play Games player ID.</li>
           <li>Your scores may be shown to other players with your Play Games profile name and picture in the "today", "this week" and "all time" rankings. You can choose who sees your profile in the Play Games settings.</li>
           <li>Not sent: your MetroPlay nickname, avatar, game boards and other game records.</li>
           <li>If you don't use Play Games or don't sign in, no scores are sent, and every game and feature still works.</li>
         </ul>
-        <p>Google handles Play Games data under its own policies and encrypts it in transit. Details: <a href="https://developer.android.com/games/pgs/data-collection" rel="noopener noreferrer">Play Games Services data disclosure</a> and the <a href="https://policies.google.com/privacy?hl=en" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+        <p>Google handles Play Games data under its own policies and encrypts it in transit. According to Google, the Play Games software also collects analytics and diagnostics data for its own stability and improvement. Details: <a href="https://developer.android.com/games/pgs/data-collection" rel="noopener noreferrer">Play Games Services data disclosure</a> and the <a href="https://policies.google.com/privacy?hl=en" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
       </section>
 
       <section id="unity" class="c-lime" aria-labelledby="unity-title">
         <h2 id="unity-title"><span class="stop" aria-hidden="true">6</span>Game Engine (Unity)</h2>
         <p>The games in MetroPlay run on the <strong>Unity</strong> game engine. The engine runs only on your device: Unity's cloud services, diagnostics (crash and performance reporting), analytics and ad services are turned off in the app. As the app also has no internet permission, the game engine cannot connect to Unity Technologies' servers or send them any data.</p>
-        <p>Unity keeps your game records only in the app's storage on your device (see "Information Stored on Your Device").</p>
+        <p>Unity keeps your game records only in the app's storage on your device (see "Information Kept on Your Device").</p>
       </section>
 
       <section id="permissions" class="c-teal" aria-labelledby="permissions-title">
@@ -175,6 +175,7 @@
           <li><strong>Notifications:</strong> for the daily reminder. It is off by default; the notification is created on the device and no data is sent for it.</li>
           <li><strong>Run at start-up, network state and keep awake:</strong> added by the Android component that schedules the reminder, so that it can be set again after the phone restarts.</li>
           <li><strong>The app's own internal protection:</strong> added by Android to stop other apps interfering with MetroPlay's internal workings. It gives no access to any of your information.</li>
+          <li><strong>Google Play license check:</strong> added by Google Play to the copy it delivers. It gives no internet access.</li>
         </ul>
         <p>There is no permission for the internet, the advertising ID, location, camera, microphone, contacts, or photos and files.</p>
       </section>
@@ -234,7 +235,7 @@
         <h2 id="contact-title"><span class="stop" aria-hidden="true">15</span>Contact</h2>
         <p>For questions or requests about privacy, data processing or this policy, contact us:</p>
         <div class="contact-card">
-          <span>SEU Studios</span>
+          <span>İbrahim Tosun (SEU Studios / Madebyseu, individual developer)</span>
           <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>
         </div>
       </section>
