@@ -50,7 +50,7 @@
       <h1>Gizlilik Politikası</h1>
       <p class="lead">Bu politika, SEU Studios adıyla yayımlanan MetroPlay oyununun hangi bilgileri cihazınızda sakladığını, Google Play hizmetleriyle hangi verilerin işlenebileceğini ve bunları nasıl yönetebileceğinizi açıklar. MetroPlay 1.5.0 ve sonraki sürümlerde reklam gösterilmez ve kullanım istatistiği toplanmaz.</p>
       <ul class="meta">
-        <li><strong>Son güncelleme:</strong> <time datetime="2026-12-30">30 Aralık 2026</time></li>
+        <li><strong>Son güncelleme:</strong> <time datetime="2027-01-01">1 Ocak 2027</time></li>
       </ul>
       <div class="route" aria-hidden="true">
         <span class="c-coral"></span><span class="c-sapphire"></span><span class="c-mint"></span><span class="c-violet"></span><span class="c-rose"></span><span class="c-lime"></span><span class="c-teal"></span>
@@ -73,7 +73,7 @@
         <li class="c-mint"><a href="#cihazda">Cihazda Saklanan Bilgiler</a></li>
         <li class="c-violet"><a href="#eski-surumler">1.5.0'dan Önceki Sürümler</a></li>
         <li class="c-rose"><a href="#siralamalar">Sıralamalar (Google Play Games)</a></li>
-        <li class="c-lime"><a href="#unity">Oyun Motoru (Unity)</a></li>
+        <li class="c-lime"><a href="#unity">Oyun Motoru</a></li>
         <li class="c-teal"><a href="#izinler">Uygulama İzinleri</a></li>
         <li class="c-coral"><a href="#yedekleme">Android Yedeklemesi</a></li>
         <li class="c-sapphire"><a href="#silme">Saklama Süresi ve Veri Silme</a></li>
@@ -102,7 +102,7 @@
           <li>Oyunlar internet bağlantısı olmadan oynanabilir. Uygulamanın internet izni yoktur; sıralamalar, güncelleme denetimi ve değerlendirme penceresi telefonunuzdaki Google Play hizmetleri üzerinden çalışır.</li>
           <li><strong>Güncelleme denetimi:</strong> MetroPlay açıldığında ve öne geldiğinde Google Play'e yeni bir sürüm olup olmadığını sorar. Google'ın açıkladığına göre bu sırada cihaz bilgisi, uygulamanın sürümü ve uygulamanın kurulu parçalarının listesi Google'a şifreli olarak gider, üçüncü taraflarla paylaşılmaz ve belirli bir süre sonra silinir; bu bilgiler SEU Studios'a gönderilmez. Yeni bir sürüm varsa oynamaya devam etmek için güncellemeniz istenir; ilerlemeniz korunur. Google Play'e ulaşılamıyorsa uygulama her zamanki gibi açılır.</li>
           <li><strong>Değerlendirme penceresi:</strong> Uygulama zaman zaman Google Play'in kendi puan verme penceresini gösterebilir. Verdiğiniz puan ve yorum Google Play'e gider ve orada herkese açık görünebilir.</li>
-          <li>Oyunlar Unity oyun motoruyla çalışır. Unity'nin bulut, tanılama, analitik ve reklam hizmetleri uygulamada kapalıdır.</li>
+          <li>2.0.0'dan itibaren oyunlar uygulamanın kendi kodunda çalışır; Unity oyun motoru uygulamadan çıkarıldı.</li>
         </ul>
       </section>
 
@@ -157,9 +157,10 @@
       </section>
 
       <section id="unity" class="c-lime" aria-labelledby="unity-baslik">
-        <h2 id="unity-baslik"><span class="stop" aria-hidden="true">6</span>Oyun Motoru (Unity)</h2>
-        <p>MetroPlay'deki oyunlar <strong>Unity</strong> oyun motoruyla çalışır. Motor yalnızca cihazınızda çalışır: Unity'nin bulut hizmetleri, tanılama (çökme ve performans raporlama), analitik ve reklam hizmetleri uygulamada kapalıdır. Uygulamanın internet izni de olmadığı için oyun motoru Unity Technologies'in sunucularına bağlanamaz ve onlara veri gönderemez.</p>
-        <p>Oyun kayıtlarınız Unity tarafından yalnızca cihazdaki uygulama alanında saklanır (bkz. "Cihazda Saklanan Bilgiler").</p>
+        <h2 id="unity-baslik"><span class="stop" aria-hidden="true">6</span>Oyun Motoru</h2>
+        <p>MetroPlay 2.0.0'dan itibaren oyunlar, açık kaynak <strong>Flutter</strong> arayüz kitiyle yazılmış uygulama kodunda çalışır; ayrı bir oyun motoru yoktur. Bu kod yalnızca cihazınızda çalışır ve kendi başına veri göndermez; uygulamanın internet izni de yoktur.</p>
+        <p>2.0.0'dan önceki sürümlerde oyunlar <strong>Unity</strong> oyun motoruyla çalışıyordu. Unity'nin bulut hizmetleri, tanılama (çökme ve performans raporlama), analitik ve reklam hizmetleri uygulamada kapalıydı; uygulamanın internet izni olmadığı için motor Unity Technologies'in sunucularına bağlanamazdı.</p>
+        <p>Oyun kayıtlarınız yalnızca cihazdaki uygulama alanında saklanır (bkz. "Cihazda Saklanan Bilgiler"). 2.0.0'a güncellediğinizde aynı kayıtlar yerinde okunur.</p>
       </section>
 
       <section id="izinler" class="c-teal" aria-labelledby="izinler-baslik">
@@ -264,7 +265,7 @@
     <div class="container">
       <p><strong>MetroPlay</strong> · SEU Studios</p>
       <p>İletişim: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> · <a href="en/" hreflang="en" lang="en">English version</a></p>
-      <p>Son güncelleme: <time datetime="2026-12-30">30 Aralık 2026</time></p>
+      <p>Son güncelleme: <time datetime="2027-01-01">1 Ocak 2027</time></p>
     </div>
   </footer>
 </body>
